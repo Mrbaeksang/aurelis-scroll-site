@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AURELIS — assembled by AI</title>
+<title>AURELIS — Time, resolved.</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   :root{--orange:#10b981;--teal:#34d399}
@@ -37,9 +37,9 @@
   <nav id="nav"><div class="brand">AURELI<span style="color:var(--orange)">S</span></div><div class="links"><span>Maison</span><span>Calibre</span><span>Reserve</span></div></nav>
   <div id="stage"><canvas id="cv"></canvas></div>
   <div id="copy">
-    <div class="sec" id="s1"><div class="kick">Haute Horlogerie</div><div class="big">AURELI<span class="o">S</span></div><div class="sub">Every component, tuned to vanish into one.</div></div>
-    <div class="sec" id="s2"><div class="kick">Assembled by hand</div><div class="big">One<br>seamless<br><span class="o">instrument</span>.</div><div class="sub">Case, calibre and dial — drawn into a single body.</div></div>
-    <div class="sec" id="s3"><div class="kick">Meet AURELIS</div><div class="big">It simply <span class="o">clicks</span>.</div><div class="sub">Two hundred parts, one breath of assembly.</div><a class="cta" href="#">Reserve yours →</a></div>
+    <div class="sec" id="s1"><div class="kick">Haute Horlogerie</div><div class="big">AURELI<span class="o">S</span></div><div class="sub">Two hundred parts. One quiet certainty.</div></div>
+    <div class="sec" id="s2"><div class="kick">The Art of Assembly</div><div class="big">Drawn<br>into<br><span class="o">one</span>.</div><div class="sub">Case, calibre, dial — a single breath of steel.</div></div>
+    <div class="sec" id="s3"><div class="kick">The Reserve</div><div class="big">Time, <span class="o">resolved</span>.</div><div class="sub">Numbered by hand. Never repeated.</div><a class="cta" href="#">Reserve No. 001 →</a></div>
     <div id="specs">
       <div class="card"><div class="n">41<span class="o">mm</span></div><div class="l">Case</div></div>
       <div class="card"><div class="n">72<span class="o">h</span></div><div class="l">Power reserve</div></div>
@@ -75,7 +75,7 @@ const rd=()=>{dirty=true;};
 addEventListener('resize',resize);
 const dots=[...document.querySelectorAll('#dots i')];
 function setTagDots(p){const n=p<0.36?0:p<0.70?1:2;dots.forEach((d,i)=>d.classList.toggle('on',i===n));
-  const t=document.getElementById('tag');t.textContent=['01 / OVERVIEW','02 / ASSEMBLY','03 / AURELIS'][n];t.style.color=n===2?'#065f46':'#34d399';}
+  const t=document.getElementById('tag');t.textContent=['01 / MAISON','02 / ASSEMBLY','03 / RESERVE'][n];t.style.color=n===2?'#065f46':'#34d399';}
 function preload(cb){imgs=new Array(FRAMES);let c=0;const L=document.getElementById('load');
   const done=()=>{c++;if(L)L.textContent=Math.round(c/FRAMES*100)+'%';if(c===FRAMES)cb();};
   for(let i=0;i<FRAMES;i++){const im=new Image();im.onload=im.onerror=done;im.src='frames_cut/'+PAD(i)+'.png';imgs[i]=im;}}
