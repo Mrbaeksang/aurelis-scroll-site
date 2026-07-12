@@ -23,14 +23,23 @@
   #specs .card{flex:1;background:rgba(255,255,255,.7);border:1px solid rgba(0,0,0,.06);border-radius:16px;padding:1.4vw 1.2vw;color:#0b0d12}
   #specs .n{font-size:2.4vw;font-weight:800;letter-spacing:-.02em}#specs .n .o{color:var(--orange)}
   #specs .l{font-size:.85vw;color:#6b7280;margin-top:.3em;text-transform:uppercase;letter-spacing:.12em}
-  #tag{position:fixed;top:11vh;left:3vw;z-index:5;font-size:1vw;letter-spacing:.4em;font-weight:700;color:var(--teal)}
+  #tag{position:fixed;top:10.4vh;left:3vw;z-index:5;font-size:1.5vw;letter-spacing:.52em;font-weight:800;color:var(--teal)}
   #dots{position:fixed;right:2.4vw;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:1.1vh}
   #dots i{width:.6vw;height:.6vw;border-radius:50%;background:#7b8496;opacity:.5;transition:.3s}#dots i.on{background:var(--orange);opacity:1;transform:scale(1.4)}
+  #reviews{top:auto;bottom:4vh;left:5vw;right:5vw;color:#0b0d12;text-align:center;background:linear-gradient(180deg,rgba(238,238,240,0),rgba(238,238,240,.9) 20%);padding:5vh 2vw 3vh;border-radius:22px}
+  #reviews .kick{color:#c2410c}#reviews .big{font-size:4.4vw}
+  #reviews .rgrid{display:flex;gap:1.4vw;margin-top:2.6vw;text-align:left}
+  #reviews .rcard{flex:1;background:rgba(255,255,255,.72);border:1px solid rgba(0,0,0,.06);border-radius:16px;padding:1.8vw 1.6vw;backdrop-filter:blur(6px)}
+  #reviews .stars{font-size:1.3vw;letter-spacing:.18em;color:var(--orange)}#reviews .stars .e{color:rgba(11,13,18,.16)}
+  #reviews .rtext{font-size:1.12vw;line-height:1.5;margin-top:1vw;color:#2a2f3a}
+  #reviews .rwho{margin-top:1.5vw;display:flex;flex-direction:column;gap:.2em}
+  #reviews .rname{font-weight:800;font-size:1.05vw}#reviews .rrole{font-size:.78vw;color:#6b7280;text-transform:uppercase;letter-spacing:.12em}
   #hint{position:fixed;left:50%;bottom:3.5vh;transform:translateX(-50%);z-index:5;color:#8a93a6;font-size:.95vw;letter-spacing:.3em;display:flex;flex-direction:column;align-items:center;gap:.6vh}
   #hint .a{animation:bob 1.4s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
   #loader{position:fixed;inset:0;z-index:40;background:#0a0c12;display:flex;align-items:center;justify-content:center;color:#8a93a6;font-size:1vw;letter-spacing:.35em;pointer-events:none}
-  #scroller{height:620vh}
-  @media (max-width:768px){.big{font-size:12vw}.sub{font-size:3.4vw;max-width:70vw}.kick{font-size:3vw}#s2{text-align:left;right:auto;left:6vw}#s2 .sub{margin-left:0}.cta{font-size:3.4vw}#specs{flex-wrap:wrap}#specs .card{flex:1 1 40%}#specs .n{font-size:6vw}#nav,#tag,#dots{font-size:3vw}}
+  #scroller{height:760vh}
+  @media (max-width:768px){.big{font-size:12vw}.sub{font-size:3.4vw;max-width:70vw}.kick{font-size:3vw}#s2{text-align:left;right:auto;left:6vw}#s2 .sub{margin-left:0}.cta{font-size:3.4vw}#specs{flex-wrap:wrap}#specs .card{flex:1 1 40%}#specs .n{font-size:6vw}#nav,#tag,#dots{font-size:3vw}
+    #reviews{bottom:2vh;left:3vw;right:3vw;padding:4vh 3vw 2.5vh}#reviews .big{font-size:8vw}#reviews .rgrid{flex-direction:column;gap:2.6vw;margin-top:5vw}#reviews .stars{font-size:4vw}#reviews .rtext{font-size:3.4vw}#reviews .rname{font-size:3.4vw}#reviews .rrole{font-size:2.6vw}#reviews .rcard{padding:4vw}}
 </style>
 </head>
 <body>
@@ -45,6 +54,27 @@
       <div class="card"><div class="n">72<span class="o">h</span></div><div class="l">Power reserve</div></div>
       <div class="card"><div class="n">28.8<span class="o">k</span></div><div class="l">Vph frequency</div></div>
       <div class="card"><div class="n">100<span class="o">m</span></div><div class="l">Water resist</div></div>
+    </div>
+    <div class="sec" id="reviews">
+      <div class="kick">Owners speak</div>
+      <div class="big">Worn, and <span class="o">believed</span>.</div>
+      <div class="rgrid">
+        <div class="rcard">
+          <div class="stars">★★★★★</div>
+          <p class="rtext">"The clasp closes like a sentence ending. Nothing about it feels manufactured — it feels concluded."</p>
+          <div class="rwho"><span class="rname">Élodie Ferran</span><span class="rrole">Collector · Geneva</span></div>
+        </div>
+        <div class="rcard">
+          <div class="stars">★★★★★</div>
+          <p class="rtext">"I've owned complications that shout. AURELIS whispers, and somehow the whole room leans in."</p>
+          <div class="rwho"><span class="rname">Marcus Vale</span><span class="rrole">Architect · London</span></div>
+        </div>
+        <div class="rcard">
+          <div class="stars">★★★★★</div>
+          <p class="rtext">"Two hundred parts and not one seam to find. My watchmaker spent an hour just admiring the case back."</p>
+          <div class="rwho"><span class="rname">Dr. Priya Anand</span><span class="rrole">Surgeon · Singapore</span></div>
+        </div>
+      </div>
     </div>
   </div>
   <div id="tag">01 / OVERVIEW</div>
@@ -87,12 +117,12 @@ function build(){
   gsap.registerPlugin(ScrollTrigger,SplitText,CustomEase);
   CustomEase.create("world","0.7,0,0.15,1");
   const sp=t=>SplitText.create(t,{type:'chars',aria:'none'}).chars;
-  const c1=sp('#s1 .big'),c2=sp('#s2 .big'),c3=sp('#s3 .big');
+  const c1=sp('#s1 .big'),c2=sp('#s2 .big'),c3=sp('#s3 .big'),c4=sp('#reviews .big');
   const mm=gsap.matchMedia();
   // reduced-motion: static final state (accessibility)
   mm.add("(prefers-reduced-motion: reduce)",()=>{
     st.frame=FRAMES-1;st.r=CFG.colors[2][0];st.g=CFG.colors[2][1];st.b=CFG.colors[2][2];st.px=-0.16;dirty=true;
-    gsap.set('#s3,#specs',{opacity:1});gsap.set('#hint',{opacity:0});setTagDots(0.8);
+    gsap.set('#s3,#reviews',{opacity:1});gsap.set('#specs,#hint',{opacity:0});setTagDots(0.8);
   });
   // full scroll experience
   mm.add("(prefers-reduced-motion: no-preference)",()=>{
@@ -110,6 +140,12 @@ function build(){
     secIn('#s1',c1,0.02,0.30);secIn('#s2',c2,0.42,0.62);secIn('#s3',c3,0.76,null);
     tl.fromTo('#specs',{opacity:0,y:40},{opacity:1,y:0,duration:.05},0.83);
     tl.to('#hint',{opacity:0,duration:.02},0.02);
+    // finale: hand the stage to owner testimonials
+    tl.to('#s3,#specs',{opacity:0,y:-40,duration:.04,ease:'power2'},0.90);
+    tl.set('#reviews',{opacity:1},0.925);
+    tl.from(c4,{yPercent:120,opacity:0,stagger:{each:.004},duration:.06,ease:'power3'},0.925);
+    tl.fromTo('#reviews .kick',{opacity:0,y:36},{opacity:1,y:0,duration:.04,ease:'power2'},0.93);
+    tl.fromTo('#reviews .rcard',{opacity:0,y:60},{opacity:1,y:0,stagger:.03,duration:.05,ease:'power3'},0.945);
   });
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>ScrollTrigger.refresh());
   window.__ready=true;
